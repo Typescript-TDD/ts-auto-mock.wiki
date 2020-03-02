@@ -1,5 +1,3 @@
-# ts-auto-mock ROADMAP
-
 Here is a list of the feature we want to add to ts-auto-mock in 2020.
 
 We cannot estimate how long it will take to develop these features because we work on it during our free time
