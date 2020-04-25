@@ -19,9 +19,6 @@ This will also help us to publish new versions of framework wrappers easily when
 #### Write articles about react, angular, vuejs, etc
 We truly believe that ts-auto-mock has a lot of potentials and every typescript project can benefit from it. We need to increase our exposure on the web to make sure people start using it
 
-#### Better website
-The current Github pages website is a good start but we can do better. We're planning to move all the documentation there so that it's going to be easily discoverable.
-
 #### Definitely Typed with 0 errors
 Now that we have Definitely Typed overnight run, the plan is to make sure to fix all the errors so that we can assure that this library will never fail at compilation time.\
 We're not going to sleep well at night until we can run a complete cycle with 0 errors.
@@ -38,6 +35,11 @@ You know it, we know it, we just need to find the right words.
 These are only a few of the features we're currently discussing.
 
 ---
+
+#### Better website
+**Done (https://typescript-tdd.github.io/ts-auto-mock/)
+The current Github pages website is a good start but we can do better. We're planning to move all the documentation there so that it's going to be easily discoverable.
+
 #### Always custom mock
 **Done in [#125](https://github.com/Typescript-TDD/ts-auto-mock/pull/125)**\
 Allow the creation of "persisted mocks".
